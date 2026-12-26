@@ -9,6 +9,6 @@ platformdirs>=4
 pwinput>=1.0.3
 pytest>=9.2.0
 requests>=2.34.2
-responses>=0.26.1
+responses>=0.26.3
 tomli-w>=1
 urllib3>=2.7.0
